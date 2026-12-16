@@ -1,0 +1,10 @@
+{
+    "model_name": "XGBoost",
+    "version": "1.0",
+    "roc_auc": 0.754081265296572,
+    "average_precision": 0.23809973624649128,
+    "n_estimators": 300,
+    "learning_rate": 0.05,
+    "max_depth": 5,
+    "scale_pos_weight": 11.369975762472228
+}
